@@ -15,7 +15,7 @@ By using angular we created a snake game with different types of modes. when we 
 Here we can also see our score and top score in the header section of the frame. As soon as the game stops the score gets displayed on the top.
 # Task-2:
 # Workflow:
-###TASK-1:
+## TASK-1:
 First step is have a basic idea about the frame ur tring to make the snake game, then by using html,styling techniques we need to create an outline grid then going on we need to create a three different types of options classic and obstacles.
  We need to use  keyboard arrows so that the snake can have the apples by parsing.When we load the game we need to click start button then we will be directed to a page where we can select options to play.In classic game if the snake touches the ends the game ends and it redirects to the main page.
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/snake3.PNG)
