@@ -18,7 +18,7 @@ Here we can also see our score and top score in the header section of the frame.
 ###TASK-1:
 First step is have a basic idea about the frame ur tring to make the snake game, then by using html,styling techniques we need to create an outline grid then going on we need to create a three different types of options classic and obstacles.
  We need to use  keyboard arrows so that the snake can have the apples by parsing.When we load the game we need to click start button then we will be directed to a page where we can select options to play.In classic game if the snake touches the ends the game ends and it redirects to the main page.
-![](://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/snake3.PNG)
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/snake3.PNG)
 Where as if we choose obstacles snake shouldn't touch the black dots which are in between while parsing for apples.If any of the black dots gets touched the game ends here even if touches the ends of the frame the game ends redirects to the main page.
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/snake4.PNG) 
 
