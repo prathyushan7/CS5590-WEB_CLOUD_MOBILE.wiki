@@ -15,7 +15,9 @@ By using angular we created a snake game with different types of modes. when we 
 Here we can also see our score and top score in the header section of the frame. As soon as the game stops the score gets displayed on the top.
 # Task-2:
 The below is the screenshot of the KG search graph
+![Search screen](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/imglab1.PNG)
 We can give the input in the field and submit for the output. From the API search it displays the results.
+
 # Workflow:
 ## TASK-1:
 First step is have a basic idea about the frame your trying to make the snake game, then by using html,styling techniques we need to create an outline grid then going on we need to create a three different types of options classic and obstacles.
@@ -27,6 +29,10 @@ Where as if we choose obstacles snake shouldn't touch the black dots which are i
 ## TASK-2:
 This task is know about the Knowledge google graph which is used for the search of information by using the google api. It helps to find the entites from the wikipedia, wikidata etc.,
 We can use the api to retrieve the data in JSON and display in the html page
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/imgl2.PNG)
+The Knowledge Graph has millions of entries that describe real-world entities like people, places, and things. These entities form the nodes of the graph.
+The following are some of the types of entities found in the Knowledge Graph:
+Book, BookSeries, EducationalOrganization, Event, GovernmentOrganization, LocalBusiness, Movie, MovieSeries, MusicAlbum, MusicGroup, MusicRecording, Organization, Periodical, Person, Place, SportsTeam, TVEpisode, TVSeries, VideoGame, VideoGameSeries, WebSite
 
 
 
