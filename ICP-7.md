@@ -1,7 +1,7 @@
 ##  N.Prathyusha Reddy 
 ## Class-id:18
 # Task:Customer management System
-In this task we will 
+In this task we will create a customer management website in which we can create a customer database in which we can add new customer , delete and edit that database. 
 ### **Customer Management System Home Page**
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Add%20customer.png)
 
