@@ -23,5 +23,4 @@
 ### **After deleting below is the display of home page**
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/After%20Delete.png)
 
-Video Link:
 
