@@ -1,7 +1,7 @@
 ##  N.Prathyusha Reddy 
 ## Class-id:18
-# Task-1:
-
+# Task:Customer management System
+In this task we will 
 ### **Customer Management System Home Page**
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Add%20customer.png)
 
