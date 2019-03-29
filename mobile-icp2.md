@@ -1,0 +1,33 @@
+###  Name: N Prathyusha Reddy
+###  Class id:18
+# Objective:
+Developed android application to order pizza with following requirements: a.Add two options for the toppings.
+
+c.Created two buttons 'ORDER' and 'SUMMARY' buttons beside to each other in pizza home page.
+
+d.When clicked on 'SUMMARY' button, the summary will display new activity in a List View
+
+e.When clicked on 'GO TO ORDER' button, the screen will navigate back to order screen
+
+f.After filling the details, when we click the 'ORDER' button has clicked, then email with the summary of the order will be displayed.
+
+Also added radio and check box buttons with linear layout in my application.
+
+Home page has option to select pizza or coffee to be ordered.
+##  Home page design in xml:
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp1.PNG)
+## Home page java
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp2.PNG)
+## Coffee order page xml design
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp3.PNG)
+## Coffee order java
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp5.PNG)
+## Pizza order page xml
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp6.PNG)
+## input home screen
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp7.PNG)
+## Pizza Order Screen
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp8.PNG)
+## Coffee Order screen
+![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/mcp9.PNG)
+
