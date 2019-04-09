@@ -15,7 +15,7 @@ ngModel: It takes the username and password given in the application
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Lab3%20Task1.txt)
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Login%20Page%20-%20Copy.png)
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Login%20Page.png)
-![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/Login%20component%20ts%20-
+
 
 TASK2: To Create a mobile application with features such as login, signup, and social login
 ![](https://github.com/prathyushan7/CS5590-WEB_CLOUD_MOBILE/blob/master/Documentation/p1.PNG)
